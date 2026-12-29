@@ -320,7 +320,7 @@ void print_token(struct t_token *token) {
 
 int token(struct t_tokenizer *tokenizer, char *buffer, FILE *fp) {
     int i = 0;
-    char c;
+    int c;
     int type = 0;
     int cur_type = T_INITIAL;
     while((c = fgetc(fp)) != EOF) {
